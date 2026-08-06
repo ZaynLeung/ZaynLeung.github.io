@@ -1,5 +1,5 @@
-# source "https://gems.ruby-china.com/"
-source "http://gems.ruby-china.com/"
+# source "https://gems.ruby-china.com/" # 已经被弃用，改为使用官方源
+source "https://rubygems.org"
 
 # Hello! This is where you manage which Jekyll version is used to run.
 # When you want to use a different version, change it below, save the
