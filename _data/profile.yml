@@ -28,9 +28,9 @@ short_bio_text_justify: True
 short_bio: >
   <p>
   Salut! I am a MSc student at HKUST. I hold a Bachelor's degree from SYSU. I have been conducting research in the <a href="https://sysu-sail.net/#/"> SAIL </a>laboratory
-  under the guidance of <a href="https://www.yulanguo.cn/">Prof. Yulan Guo</a> and <a href="https://jimmyqing.github.io/">Associate Prof. Gao Qing</a>. 
-  My research interests focus on humanoid robot retargeting, human-demonstrated skill transfer, and dexterous manipulation, particularly related to dexterous hands. 
-  I am also interested in multi-agent reinforcement learning and building multi-agent systems, especially in the embodied AI area. I look forward to exchanging ideas with everyone.
+  under the guidance of <a href="https://jimmyqing.github.io/">Prof. Gao Qing</a>. 
+  My research interests focus on humanoid robot learning, human-demonstrated skill transfer, and dexterous manipulation, particularly related to dexterous hands. 
+  I am also interested in multi-agent reinforcement learning and building multi-agent collaboration systems, especially in the embodied AI area. I look forward to exchanging ideas with everyone.
   </p>
 
 portrait_url: assets/images/photos/profile.jpg
